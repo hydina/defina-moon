@@ -1,6 +1,6 @@
 {
     "name": "hydina/defina-moon",
-    "description": "A full-featured PHP engine for creating dynamic web interfaces using Yii",
+    "description": "Livewire for Yii2",
     "keywords": [
         "yii",
         "php",
